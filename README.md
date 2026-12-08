@@ -1,4 +1,4 @@
-# 河川清掃船 3Dアクション（River Cleanup Crew）
+# 河川清掃船 (River Sweep Boat Game)
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/353668b6-cefe-45e2-add4-94ee5b3dad5c" />
 
