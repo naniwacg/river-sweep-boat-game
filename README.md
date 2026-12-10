@@ -2,7 +2,7 @@
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/353668b6-cefe-45e2-add4-94ee5b3dad5c" />
 
-- [GitHubページ](https://github.com/naniwacg/river-sweep-boat-game/)
+- [GitHubページ](https://naniwacg.github.io/river-sweep-boat-game/)
 
 Three.js（r128）と Tailwind CSS を用いて構築された、ブラウザで動作する3D河川清掃アクションゲームです。  
 双胴型の清掃船を操縦し、川を流れる漂流ゴミを船首コンベアや船員のタモ網で回収して、60秒以内に当日のノルマ達成と高評価（Aランク）を目指します。
